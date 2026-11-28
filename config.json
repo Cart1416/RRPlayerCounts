@@ -55,6 +55,11 @@
             "name": "HomeRec",
             "format": "kittyrec",
             "url": "https://homerec.net/api/site/status"
+        },
+        "Rec EOS": {
+            "name": "Rec EOS",
+            "format": "kittyrec",
+            "url": "https://api.rec-eos.com/web/status"
         }
     }
 }
