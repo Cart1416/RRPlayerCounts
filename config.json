@@ -60,6 +60,11 @@
             "name": "Rec EOS",
             "format": "kittyrec",
             "url": "https://api.rec-eos.com/web/status"
+        },
+        "Rec.run": {
+            "name": "Rec.run",
+            "format": "recrun",
+            "url": "https://ns.rec.run/serverstats"
         }
     }
 }
