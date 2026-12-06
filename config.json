@@ -65,6 +65,11 @@
             "name": "Rec.run",
             "format": "recrun",
             "url": "https://ns.rec.run/serverstats"
+        },
+        "Rec.pet (Vanadium)": {
+            "name": "Rec.pet (Vanadium)",
+            "format": "vanadium",
+            "url": "https://rec.pet/api/misc/players-online"
         }
     }
 }
