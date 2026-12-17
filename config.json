@@ -70,6 +70,11 @@
             "name": "Rec.pet (Vanadium)",
             "format": "vanadium",
             "url": "https://rec.pet/api/misc/players-online"
+        },
+        "FrutiRec": {
+            "name": "FrutiRec",
+            "format": "kittyrec",
+            "url": "https://recolected.com/api/playercount"
         }
     }
 }
