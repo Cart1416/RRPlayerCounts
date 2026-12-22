@@ -75,6 +75,11 @@
             "name": "FrutiRec",
             "format": "kittyrec",
             "url": "https://recolected.com/api/playercount"
+        },
+        "RecFrost": {
+            "name": "RecFrost",
+            "format": "kittyrec",
+            "url": "https://www.citizn.pw/api/stats/online"
         }
     }
 }
