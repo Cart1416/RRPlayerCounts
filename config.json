@@ -81,7 +81,7 @@
             "format": "kittyrec",
             "url": "https://www.citizn.pw/api/stats/online"
         },
-        "RecUnite: {
+        "RecUnite": {
             "name": "RecUnite",
             "format": "recunite",
             "url": "https://www.recunite.net/api/status"
