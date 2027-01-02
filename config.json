@@ -85,6 +85,11 @@
             "name": "RecUnite",
             "format": "recunite",
             "url": "https://www.recunite.net/api/status"
+        },
+        "Oasis": {
+            "name": "Oasis",
+            "format": "oasis",
+            "url": "https://oasisrec.online/api/site/online"
         }
     }
 }
